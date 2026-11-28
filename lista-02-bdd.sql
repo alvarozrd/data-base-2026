@@ -120,7 +120,6 @@ SELECT TABLE_CATALOG        AS 'Banco de Dados',
 FROM INFORMATION_SCHEMA.COLUMNS
 WHERE TABLE_NAME = 'CLIENTES';
 GO 
-
 -- Exibe informações sobre as restrições da tabela
 SELECT CONSTRAINT_CATALOG   AS 'Banco de Dados',
        TABLE_NAME           AS 'Tabela',
